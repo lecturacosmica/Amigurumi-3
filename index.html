@@ -1,0 +1,420 @@
+
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso de Amigurumi para Niñas en Cusco | NaniCursos</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#f472b6',    /* Pink-400 */
+                        secondary: '#db2777',  /* Pink-600 */
+                        accent: '#8b5cf6',     /* Violet-500 */
+                        soft: '#fdf2f8',       /* Pink-50 */
+                        dark: '#1e293b'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Quicksand', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+        }
+        .hero-pattern {
+            background-color: #fdf2f8;
+            background-image: url("https://www.transparenttextures.com/patterns/cubes.png");
+        }
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="font-sans text-dark bg-white overflow-x-hidden">
+
+    <!-- Header / Nav -->
+    <nav class="fixed w-full z-50 glass border-b border-pink-100 py-3">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="bg-primary text-white p-2 rounded-full leading-none">
+                    <i class="fas fa-yarn text-xl"></i>
+                </div>
+                <span class="font-display font-bold text-xl text-secondary">NaniCursos</span>
+            </div>
+            <a href="https://wa.me/51972650745?text=Hola!%20Deseo%20información%20sobre%20el%20curso%20de%20Amigurumi" 
+               class="bg-green-500 hover:bg-green-600 text-white px-5 py-2 rounded-full font-semibold transition-all flex items-center gap-2 text-sm md:text-base shadow-lg">
+                <i class="fab fa-whatsapp"></i> <span class="hidden sm:inline">Consultar ahora</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 md:pt-48 md:pb-32 hero-pattern overflow-hidden">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="w-full md:w-1/2 space-y-6 text-center md:text-left">
+                    <span class="inline-block bg-pink-100 text-secondary px-4 py-1 rounded-full text-sm font-bold tracking-wide uppercase">
+                        Cusco - Verano 2025
+                    </span>
+                    <h1 class="font-display text-4xl md:text-6xl font-extrabold text-dark leading-tight">
+                        Regálale una <span class="text-primary italic">habilidad</span> que le durará toda la vida ✨
+                    </h1>
+                    <p class="text-lg text-slate-600 max-w-lg mx-auto md:mx-0">
+                        Curso de tejido <strong>Amigurumi para niñas de 9 a 15 años</strong>. Ayuda a tu hija a concentrarse, fortalecer su confianza y despertar su creatividad en un ambiente tranquilo.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start pt-4">
+                        <a href="#precios" class="bg-secondary hover:bg-pink-700 text-white px-8 py-4 rounded-2xl font-bold text-lg shadow-xl hover:shadow-2xl transition-all transform hover:-translate-y-1 text-center">
+                            ¡Asegurar mi cupo hoy!
+                        </a>
+                        <a href="#info" class="bg-white border-2 border-pink-200 text-pink-600 px-8 py-4 rounded-2xl font-bold text-lg hover:bg-pink-50 transition-all text-center">
+                            Ver detalles del curso
+                        </a>
+                    </div>
+                    <div class="flex items-center justify-center md:justify-start gap-4 pt-6 text-slate-500 text-sm">
+                        <div class="flex -space-x-2">
+                            <img src="https://i.pravatar.cc/100?u=1" class="w-8 h-8 rounded-full border-2 border-white" alt="Mama 1">
+                            <img src="https://i.pravatar.cc/100?u=2" class="w-8 h-8 rounded-full border-2 border-white" alt="Mama 2">
+                            <img src="https://i.pravatar.cc/100?u=3" class="w-8 h-8 rounded-full border-2 border-white" alt="Mama 3">
+                        </div>
+                        <p><strong>+200 niñas</strong> ya descubrieron su talento</p>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 relative">
+                    <div class="relative z-10 rounded-3xl overflow-hidden shadow-2xl border-8 border-white floating">
+                        <img src="https://picsum.photos/seed/knit/800/800" class="w-full h-auto object-cover" alt="Niña tejiendo amigurumi">
+                    </div>
+                    <!-- Decorative Elements -->
+                    <div class="absolute -top-10 -right-10 w-32 h-32 bg-yellow-200 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse"></div>
+                    <div class="absolute -bottom-10 -left-10 w-48 h-48 bg-pink-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse" style="animation-delay: 2s"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PASTOR: Problem & Agitation -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 max-w-4xl text-center">
+            <h2 class="font-display text-3xl md:text-4xl font-bold mb-8">¿Notas que tu hija pasa mucho tiempo frente a las pantallas? 📱</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-6 rounded-2xl bg-soft border border-pink-100">
+                    <div class="text-primary text-3xl mb-4"><i class="fas fa-brain"></i></div>
+                    <h3 class="font-bold mb-2">Falta de Enfoque</h3>
+                    <p class="text-slate-600 text-sm">A veces les cuesta concentrarse en una sola actividad por mucho tiempo.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-soft border border-pink-100">
+                    <div class="text-primary text-3xl mb-4"><i class="fas fa-heart-crack"></i></div>
+                    <h3 class="font-bold mb-2">Baja Autoestima</h3>
+                    <p class="text-slate-600 text-sm">Sentir que no pueden "crear" algo con sus propias manos desde cero.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-soft border border-pink-100">
+                    <div class="text-primary text-3xl mb-4"><i class="fas fa-battery-half"></i></div>
+                    <h3 class="font-bold mb-2">Estrés Escolar</h3>
+                    <p class="text-slate-600 text-sm">Necesitan un espacio de paz y desconexión creativa fuera de las tareas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PASTOR: Solution / Benefits -->
+    <section id="info" class="py-20 bg-soft">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-display text-3xl md:text-5xl font-bold text-dark mb-4">MIRA TODO LO QUE INCLUYE 🧶</h2>
+                <p class="text-slate-600">Un curso diseñado para que empiecen desde cero y se lleven su obra de arte.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <div class="flex gap-4 p-4 bg-white rounded-2xl shadow-sm border border-pink-100 hover:shadow-md transition-all">
+                        <div class="bg-pink-100 text-primary w-12 h-12 flex items-center justify-center rounded-xl flex-shrink-0">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">12 horas de aprendizaje</h4>
+                            <p class="text-slate-600 text-sm">Dividido en 6 sesiones de 2 horas cada una para un avance progresivo.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 p-4 bg-white rounded-2xl shadow-sm border border-pink-100 hover:shadow-md transition-all">
+                        <div class="bg-pink-100 text-primary w-12 h-12 flex items-center justify-center rounded-xl flex-shrink-0">
+                            <i class="fas fa-box-open"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">TODOS los materiales incluidos</h4>
+                            <p class="text-slate-600 text-sm">Hilos de algodón, crochet, agujas y todo lo necesario. ¡No traes nada!</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 p-4 bg-white rounded-2xl shadow-sm border border-pink-100 hover:shadow-md transition-all">
+                        <div class="bg-pink-100 text-primary w-12 h-12 flex items-center justify-center rounded-xl flex-shrink-0">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Grupo súper reducido</h4>
+                            <p class="text-slate-600 text-sm">Máximo 8 niñas por grupo para asegurar una atención personalizada.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 p-4 bg-white rounded-2xl shadow-sm border border-pink-100 hover:shadow-md transition-all">
+                        <div class="bg-pink-100 text-primary w-12 h-12 flex items-center justify-center rounded-xl flex-shrink-0">
+                            <i class="fas fa-cookie-bite"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Refrigerio delicioso</h4>
+                            <p class="text-slate-600 text-sm">Cada clase incluye un break saludable para recargar energía.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="bg-white p-6 rounded-3xl shadow-xl">
+                        <img src="https://picsum.photos/seed/workshop/600/400" class="rounded-2xl w-full mb-6" alt="Taller de tejido">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-pink-50 p-4 rounded-xl text-center">
+                                <span class="block text-2xl font-bold text-secondary">S/175</span>
+                                <span class="text-xs text-slate-500 font-bold uppercase">Inversión única</span>
+                            </div>
+                            <div class="bg-violet-50 p-4 rounded-xl text-center">
+                                <span class="block text-2xl font-bold text-accent">Cusco</span>
+                                <span class="text-xs text-slate-500 font-bold uppercase">Ubicación local</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="font-display text-3xl font-bold text-center mb-12">Decenas de mamás felices en Cusco 😍</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-soft p-8 rounded-3xl relative">
+                    <div class="absolute -top-4 left-8 text-primary opacity-20 text-6xl"><i class="fas fa-quote-left"></i></div>
+                    <p class="italic text-slate-700 mb-6">"Mi hija de 11 años estaba pegada al celular todo el día. Desde que empezó el curso de amigurumi, se queda tejiendo en las tardes y hasta me hizo un llaverito. ¡Su paciencia ha mejorado muchísimo!"</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.pravatar.cc/150?u=mama1" class="w-12 h-12 rounded-full" alt="Maria">
+                        <div>
+                            <p class="font-bold">María Fernández</p>
+                            <p class="text-xs text-slate-500">Mamá de Luciana</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="bg-soft p-8 rounded-3xl relative">
+                    <div class="absolute -top-4 left-8 text-primary opacity-20 text-6xl"><i class="fas fa-quote-left"></i></div>
+                    <p class="italic text-slate-700 mb-6">"Me encantó que el grupo fuera pequeño. Sharon es súper paciente y les enseña con mucho cariño. El local en Wanchaq es muy cómodo y seguro. ¡Recomendadísimo!"</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.pravatar.cc/150?u=mama2" class="w-12 h-12 rounded-full" alt="Carla">
+                        <div>
+                            <p class="font-bold">Carla Quispe</p>
+                            <p class="text-xs text-slate-500">Mamá de Sofía</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="bg-soft p-8 rounded-3xl relative">
+                    <div class="absolute -top-4 left-8 text-primary opacity-20 text-6xl"><i class="fas fa-quote-left"></i></div>
+                    <p class="italic text-slate-700 mb-6">"Buscaba una actividad diferente para el verano y el amigurumi fue la mejor elección. Ver a mi niña tan orgullosa de su muñequito terminado no tiene precio. ¡Gracias NaniCursos!"</p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.pravatar.cc/150?u=mama3" class="w-12 h-12 rounded-full" alt="Elena">
+                        <div>
+                            <p class="font-bold">Elena Salas</p>
+                            <p class="text-xs text-slate-500">Mamá de Camila</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule / Call to Action -->
+    <section id="precios" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-pink-500/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="text-center mb-12">
+                <h2 class="font-display text-3xl md:text-5xl font-bold mb-4">Elige tu horario y asegura tu lugar ✨</h2>
+                <p class="text-slate-400">Cupos limitados por grupo (Máximo 8 niñas)</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <!-- Horario 1 & 2 -->
+                <div class="bg-white/5 border border-white/10 p-8 rounded-3xl hover:border-pink-500/50 transition-all">
+                    <h3 class="text-2xl font-bold text-primary mb-6 flex items-center gap-3">
+                        <i class="fas fa-sun"></i> Turno Mañana
+                    </h3>
+                    <div class="space-y-6">
+                        <div class="p-4 bg-white/5 rounded-2xl">
+                            <p class="font-bold text-pink-200">Horario 1 (Mar y Jue)</p>
+                            <p class="text-sm">11:00 am a 1:00 pm</p>
+                            <p class="text-xs text-slate-400 mt-1 italic">Fechas: 3, 5, 10, 12, 17 y 19 Feb</p>
+                        </div>
+                        <div class="p-4 bg-white/5 rounded-2xl">
+                            <p class="font-bold text-pink-200">Horario 2 (Mie y Vie)</p>
+                            <p class="text-sm">9:00 am a 11:00 am</p>
+                            <p class="text-xs text-slate-400 mt-1 italic">Fechas: 4, 6, 11, 13, 18 y 20 Feb</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Horario 3 & 4 -->
+                <div class="bg-white/5 border border-white/10 p-8 rounded-3xl hover:border-violet-500/50 transition-all">
+                    <h3 class="text-2xl font-bold text-accent mb-6 flex items-center gap-3">
+                        <i class="fas fa-moon"></i> Turno Tarde
+                    </h3>
+                    <div class="space-y-6">
+                        <div class="p-4 bg-white/5 rounded-2xl">
+                            <p class="font-bold text-violet-200">Horario 3 (Lun y Mie)</p>
+                            <p class="text-sm">3:00 pm a 5:00 pm</p>
+                            <p class="text-xs text-slate-400 mt-1 italic">Fechas: 2, 4, 9, 11, 16 y 18 Feb</p>
+                        </div>
+                        <div class="p-4 bg-white/5 rounded-2xl">
+                            <p class="font-bold text-violet-200">Horario 4 (Mar y Jue)</p>
+                            <p class="text-sm">3:00 pm a 5:00 pm</p>
+                            <p class="text-xs text-slate-400 mt-1 italic">Fechas: 3, 5, 10, 12, 17 y 19 Feb</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Price & Promo -->
+            <div class="mt-16 max-w-2xl mx-auto text-center">
+                <div class="bg-pink-600 rounded-3xl p-8 shadow-2xl transform hover:scale-105 transition-all">
+                    <p class="text-pink-100 uppercase font-bold tracking-widest mb-2">Inversión Total</p>
+                    <div class="text-6xl font-black mb-4">S/ 175</div>
+                    <div class="bg-white/20 p-4 rounded-2xl mb-6">
+                        <p class="font-bold text-yellow-300">🔥 PROMO ESPECIAL:</p>
+                        <p class="text-sm italic">Inscribe a 2 niñas o lleva 2 cursos y paga solo <span class="font-bold underline">S/ 159</span> por cada uno.</p>
+                    </div>
+                    <a href="https://wa.me/51972650745?text=Hola!%20Deseo%20separar%20mi%20cupo%20de%20Amigurumi" 
+                       class="inline-block w-full bg-white text-pink-700 py-5 rounded-2xl font-black text-xl hover:bg-yellow-400 hover:text-pink-900 transition-all shadow-xl uppercase tracking-tight">
+                        ¡Separar cupo con S/ 20!
+                    </a>
+                    <p class="mt-4 text-xs text-pink-200">Paga el restante al inicio de la primera clase.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Methods -->
+    <section class="py-16 bg-white border-b border-pink-100">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-xl font-bold mb-8 text-slate-500 uppercase tracking-widest">Aceptamos todos los medios</h3>
+            <div class="flex flex-wrap justify-center items-center gap-12 opacity-80">
+                <div class="flex flex-col items-center gap-2">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Yape_text_logo.svg/1024px-Yape_text_logo.svg.png" class="h-12 w-auto grayscale hover:grayscale-0 transition-all" alt="Yape">
+                    <span class="text-xs font-bold text-slate-400">972 650 745</span>
+                </div>
+                <div class="flex flex-col items-center gap-2">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Yape_text_logo.svg/1024px-Yape_text_logo.svg.png" class="h-12 w-auto grayscale hover:grayscale-0 transition-all" alt="Plin" style="filter: hue-rotate(180deg);">
+                    <span class="text-xs font-bold text-slate-400">Sharon Diaz L.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-20 bg-soft">
+        <div class="container mx-auto px-4 max-w-3xl">
+            <h2 class="font-display text-3xl font-bold text-center mb-12">Preguntas Frecuentes</h2>
+            <div class="space-y-4">
+                <details class="group bg-white rounded-2xl p-6 border border-pink-100">
+                    <summary class="list-none flex justify-between items-center cursor-pointer font-bold">
+                        <span>¿Aceptan niñas de menos de 9 años?</span>
+                        <span class="transition group-open:rotate-180"><i class="fas fa-chevron-down"></i></span>
+                    </summary>
+                    <p class="mt-4 text-slate-600 text-sm">Por ahora, nuestro curso está diseñado para niñas de 9 años en adelante, ya que usamos técnicas y tiempos de concentración que podrían cansar a las más pequeñitas. ¡Nos encantará recibirla cuando cumpla la edad!</p>
+                </details>
+                <details class="group bg-white rounded-2xl p-6 border border-pink-100">
+                    <summary class="list-none flex justify-between items-center cursor-pointer font-bold">
+                        <span>¿Puedo quedarme a esperar a mi hija?</span>
+                        <span class="transition group-open:rotate-180"><i class="fas fa-chevron-down"></i></span>
+                    </summary>
+                    <p class="mt-4 text-slate-600 text-sm">¡Claro que sí! Eres bienvenida a quedarte. Tenemos un espacio cómodo para que puedas esperar mientras tu niña crea su obra de arte. Nos encanta que los papás vean el ambiente de alegría.</p>
+                </details>
+                <details class="group bg-white rounded-2xl p-6 border border-pink-100">
+                    <summary class="list-none flex justify-between items-center cursor-pointer font-bold">
+                        <span>¿Dónde exactamente es el local?</span>
+                        <span class="transition group-open:rotate-180"><i class="fas fa-chevron-down"></i></span>
+                    </summary>
+                    <p class="mt-4 text-slate-600 text-sm">Estamos ubicados en <strong>Av. Túpac Amaru N-13 Urb. Progreso - Wanchaq, Cusco</strong>. Es una zona de fácil acceso y muy segura. <a href="https://maps.app.goo.gl/XRoAw6k724baA8HU7" target="_blank" class="text-primary font-bold underline">Ver en Google Maps</a></p>
+                </details>
+                <details class="group bg-white rounded-2xl p-6 border border-pink-100">
+                    <summary class="list-none flex justify-between items-center cursor-pointer font-bold">
+                        <span>¿Cómo reservo el cupo?</span>
+                        <span class="transition group-open:rotate-180"><i class="fas fa-chevron-down"></i></span>
+                    </summary>
+                    <p class="mt-4 text-slate-600 text-sm">Puedes separar tu cupo con solo S/ 20 vía Yape o Plin al 972650745 a nombre de Sharon Diaz Lezcano. Luego nos envías el voucher por WhatsApp con el nombre de tu niña y el horario elegido.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky Mobile CTA -->
+    <div class="md:hidden fixed bottom-0 left-0 w-full p-4 glass z-50 border-t border-pink-100">
+        <a href="https://wa.me/51972650745?text=Hola!%20Deseo%20separar%20mi%20cupo%20de%20Amigurumi" 
+           class="flex items-center justify-center gap-3 w-full bg-secondary text-white py-4 rounded-2xl font-bold shadow-xl animate-bounce">
+            <i class="fab fa-whatsapp text-xl"></i> ¡RESERVAR CUPO AHORA!
+        </a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="py-20 bg-slate-100 border-t border-slate-200">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="text-center md:text-left">
+                    <div class="flex items-center gap-2 justify-center md:justify-start mb-4">
+                        <div class="bg-primary text-white p-2 rounded-full leading-none">
+                            <i class="fas fa-yarn text-xl"></i>
+                        </div>
+                        <span class="font-display font-bold text-xl text-secondary">NaniCursos</span>
+                    </div>
+                    <p class="text-slate-500 text-sm max-w-xs">Talleres creativos para niños y jóvenes en la ciudad imperial del Cusco.</p>
+                </div>
+                <div class="flex gap-6 text-2xl text-slate-400">
+                    <a href="#" class="hover:text-primary transition-colors"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="hover:text-primary transition-colors"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-primary transition-colors"><i class="fab fa-tiktok"></i></a>
+                </div>
+                <div class="text-center md:text-right">
+                    <p class="text-sm font-bold text-slate-700">© 2025 NaniCursos Cusco</p>
+                    <p class="text-xs text-slate-400">Hecho con ❤️ para las tejedoras del futuro.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+        // Smooth scroll implementation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple Analytics or tracking could go here
+        console.log("NaniCursos Landing Page Ready - Expert CRO Implementation");
+    </script>
+</body>
+</html>
